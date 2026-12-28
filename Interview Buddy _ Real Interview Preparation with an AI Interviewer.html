@@ -1,0 +1,716 @@
+<!DOCTYPE html>
+<!-- saved from url=(0046)https://interviewbuddy.pages.dev/#blog-section -->
+<html lang="en" class="translated-ltr"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Basic Meta Tags -->
+    <title>Interview Buddy | Real Interview Preparation with an AI Interviewer</title>
+    <meta name="description" content="AI 면접관 인터뷰 버디와 함께 직무, 회사, 이력서에 맞는 맞춤형 질문으로 실전처럼 면접을 준비하고, AI의 상세한 피드백과 코칭으로 합격률을 높여보세요.">
+    <meta name="keywords" content="AI 면접, 모의 면접, 면접 연습, 취업 준비, AI 면접관, 이력서 분석, 면접 피드백, Interview Buddy">
+
+    <!-- Open Graph Meta Tags for Social Sharing -->
+    <meta property="og:title" content="인터뷰 버디 | AI 면접관과 함께하는 실전 면접 준비">
+    <meta property="og:description" content="AI가 내 이력서와 지원 회사에 맞춰 면접 질문을 생성하고, 답변에 대한 실시간 피드백과 코칭을 제공합니다.">
+    <meta property="og:image" content="https://placehold.co/1200x630/3b82f6/ffffff?text=Interview%20Buddy">
+    <meta property="og:url" content="https://interviewbuddy.pages.dev/">
+    <meta property="og:type" content="website">
+
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="인터뷰 버디 | AI 면접관과 함께하는 실전 면접 준비">
+    <meta name="twitter:description" content="AI가 내 이력서와 지원 회사에 맞춰 면접 질문을 생성하고, 답변에 대한 실시간 피드백과 코칭을 제공합니다.">
+    <meta name="twitter:image" content="https://placehold.co/1200x630/3b82f6/ffffff?text=Interview%20Buddy">
+    
+    <!-- Kakao AdFit Script -->
+    <script type="text/javascript" src="./Interview Buddy _ Real Interview Preparation with an AI Interviewer_files/ba.min.js" async=""></script>
+
+    <script src="./Interview Buddy _ Real Interview Preparation with an AI Interviewer_files/saved_resource"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com/">
+    <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+    <link href="./Interview Buddy _ Real Interview Preparation with an AI Interviewer_files/css2" rel="stylesheet">
+    <style>
+        html { scroll-behavior: smooth; }
+        body {
+            font-family: 'Noto Sans KR', sans-serif;
+            background-color: #f8fafc; /* Gray-50 */
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+        .animate-fade-in { animation: fadeIn 0.5s ease-in-out forwards; }
+        .main-card {
+            background-color: white;
+            border-radius: 1.5rem;
+            box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+            transition: all 0.5s cubic-bezier(0.25, 0.8, 0.25, 1);
+            overflow: hidden;
+        }
+        .loader {
+            border: 4px solid rgba(0, 0, 0, 0.1);
+            border-left-color: #3b82f6;
+            border-radius: 50%;
+            width: 40px;
+            height: 40px;
+            animation: spin 1s linear infinite;
+        }
+        .radio-label input[type="radio"] { display: none; }
+        .radio-label span {
+            padding: 0.5rem 1.25rem;
+            border-radius: 9999px;
+            background-color: #f3f4f6;
+            color: #4b5563;
+            cursor: pointer;
+            transition: all 0.2s ease-in-out;
+            font-weight: 500;
+        }
+        .radio-label input[type="radio"]:checked + span {
+            background-color: #1e40af;
+            color: white;
+            box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+        }
+        .switch { position: relative; display: inline-block; width: 52px; height: 30px; }
+        .switch input { opacity: 0; width: 0; height: 0; }
+        .slider { position: absolute; cursor: pointer; top: 0; left: 0; right: 0; bottom: 0; background-color: #ccc; transition: .4s; border-radius: 30px; }
+        .slider:before { position: absolute; content: ""; height: 22px; width: 22px; left: 4px; bottom: 4px; background-color: white; transition: .4s; border-radius: 50%; box-shadow: 0 1px 3px rgba(0,0,0,0.2); }
+        input:checked + .slider { background-color: #3b82f6; }
+        input:checked + .slider:before { transform: translateX(22px); }
+        .progress-bar-bg { background-color: #e5e7eb; }
+        .progress-bar { transition: width 0.5s ease-in-out; }
+        .modal-content h3 { font-size: 1.25rem; font-weight: 700; margin-bottom: 1rem; color: #1f2937; }
+        .modal-content ul { list-style-type: none; padding: 0; text-align: left; }
+        .modal-content li { margin-bottom: 0.75rem; display: flex; align-items: flex-start; }
+        .modal-content li .icon { color: #3b82f6; width: 20px; height: 20px; margin-right: 0.75rem; flex-shrink: 0; margin-top: 2px;}
+        .faq-item summary { cursor: pointer; }
+        .faq-item[open] summary svg { transform: rotate(180deg); }
+    </style>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.container{width:100%}@media (min-width: 640px){.container{max-width:640px}}@media (min-width: 768px){.container{max-width:768px}}@media (min-width: 1024px){.container{max-width:1024px}}@media (min-width: 1280px){.container{max-width:1280px}}@media (min-width: 1536px){.container{max-width:1536px}}.fixed{position:fixed}.sticky{position:sticky}.inset-0{inset:0px}.top-0{top:0px}.left-1\/2{left:50%}.top-5{top:1.25rem}.z-40{z-index:40}.z-50{z-index:50}.mx-auto{margin-left:auto;margin-right:auto}.mb-12{margin-bottom:3rem}.mb-2{margin-bottom:0.5rem}.mb-3{margin-bottom:0.75rem}.mb-4{margin-bottom:1rem}.mb-6{margin-bottom:1.5rem}.mb-8{margin-bottom:2rem}.mt-2{margin-top:0.5rem}.mt-4{margin-top:1rem}.mt-6{margin-top:1.5rem}.mt-8{margin-top:2rem}.block{display:block}.inline-block{display:inline-block}.flex{display:flex}.grid{display:grid}.hidden{display:none}.h-16{height:4rem}.h-2\.5{height:0.625rem}.h-6{height:1.5rem}.h-7{height:1.75rem}.min-h-\[120px\]{min-height:120px}.min-h-\[400px\]{min-height:400px}.w-6{width:1.5rem}.w-7{width:1.75rem}.w-full{width:100%}.max-w-2xl{max-width:42rem}.max-w-md{max-width:28rem}.max-w-sm{max-width:24rem}.-translate-x-1\/2{--tw-translate-x:-50%;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.transform{transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-center{align-items:center}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-2{gap:0.5rem}.gap-3{gap:0.75rem}.gap-4{gap:1rem}.gap-6{gap:1.5rem}.gap-8{gap:2rem}.space-y-2 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.5rem * var(--tw-space-y-reverse))}.space-y-4 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem * var(--tw-space-y-reverse))}.space-y-6 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.5rem * var(--tw-space-y-reverse))}.overflow-hidden{overflow:hidden}.whitespace-pre-wrap{white-space:pre-wrap}.rounded-2xl{border-radius:1rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:0.5rem}.border{border-width:1px}.border-b{border-bottom-width:1px}.border-t{border-top-width:1px}.border-blue-200{--tw-border-opacity:1;border-color:rgb(191 219 254 / var(--tw-border-opacity, 1))}.border-gray-200{--tw-border-opacity:1;border-color:rgb(229 231 235 / var(--tw-border-opacity, 1))}.border-gray-300{--tw-border-opacity:1;border-color:rgb(209 213 219 / var(--tw-border-opacity, 1))}.border-gray-700{--tw-border-opacity:1;border-color:rgb(55 65 81 / var(--tw-border-opacity, 1))}.border-indigo-200{--tw-border-opacity:1;border-color:rgb(199 210 254 / var(--tw-border-opacity, 1))}.bg-black{--tw-bg-opacity:1;background-color:rgb(0 0 0 / var(--tw-bg-opacity, 1))}.bg-blue-100{--tw-bg-opacity:1;background-color:rgb(219 234 254 / var(--tw-bg-opacity, 1))}.bg-blue-50{--tw-bg-opacity:1;background-color:rgb(239 246 255 / var(--tw-bg-opacity, 1))}.bg-blue-600{--tw-bg-opacity:1;background-color:rgb(37 99 235 / var(--tw-bg-opacity, 1))}.bg-gray-200{--tw-bg-opacity:1;background-color:rgb(229 231 235 / var(--tw-bg-opacity, 1))}.bg-gray-50{--tw-bg-opacity:1;background-color:rgb(249 250 251 / var(--tw-bg-opacity, 1))}.bg-gray-500{--tw-bg-opacity:1;background-color:rgb(107 114 128 / var(--tw-bg-opacity, 1))}.bg-gray-800{--tw-bg-opacity:1;background-color:rgb(31 41 55 / var(--tw-bg-opacity, 1))}.bg-green-100{--tw-bg-opacity:1;background-color:rgb(220 252 231 / var(--tw-bg-opacity, 1))}.bg-green-600{--tw-bg-opacity:1;background-color:rgb(22 163 74 / var(--tw-bg-opacity, 1))}.bg-indigo-50{--tw-bg-opacity:1;background-color:rgb(238 242 255 / var(--tw-bg-opacity, 1))}.bg-indigo-600{--tw-bg-opacity:1;background-color:rgb(79 70 229 / var(--tw-bg-opacity, 1))}.bg-purple-100{--tw-bg-opacity:1;background-color:rgb(243 232 255 / var(--tw-bg-opacity, 1))}.bg-red-500{--tw-bg-opacity:1;background-color:rgb(239 68 68 / var(--tw-bg-opacity, 1))}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.bg-white\/80{background-color:rgb(255 255 255 / 0.8)}.bg-opacity-50{--tw-bg-opacity:0.5}.p-4{padding:1rem}.p-5{padding:1.25rem}.p-6{padding:1.5rem}.p-8{padding:2rem}.p-3{padding:0.75rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-4{padding-left:1rem;padding-right:1rem}.px-5{padding-left:1.25rem;padding-right:1.25rem}.px-6{padding-left:1.5rem;padding-right:1.5rem}.px-8{padding-left:2rem;padding-right:2rem}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.py-10{padding-top:2.5rem;padding-bottom:2.5rem}.py-12{padding-top:3rem;padding-bottom:3rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-3{padding-top:0.75rem;padding-bottom:0.75rem}.py-8{padding-top:2rem;padding-bottom:2rem}.pt-6{padding-top:1.5rem}.text-left{text-align:left}.text-center{text-align:center}.text-2xl{font-size:1.5rem;line-height:2rem}.text-3xl{font-size:1.875rem;line-height:2.25rem}.text-base{font-size:1rem;line-height:1.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.font-bold{font-weight:700}.font-medium{font-weight:500}.font-semibold{font-weight:600}.leading-relaxed{line-height:1.625}.tracking-tight{letter-spacing:-0.025em}.text-blue-600{--tw-text-opacity:1;color:rgb(37 99 235 / var(--tw-text-opacity, 1))}.text-blue-700{--tw-text-opacity:1;color:rgb(29 78 216 / var(--tw-text-opacity, 1))}.text-gray-400{--tw-text-opacity:1;color:rgb(156 163 175 / var(--tw-text-opacity, 1))}.text-gray-500{--tw-text-opacity:1;color:rgb(107 114 128 / var(--tw-text-opacity, 1))}.text-gray-600{--tw-text-opacity:1;color:rgb(75 85 99 / var(--tw-text-opacity, 1))}.text-gray-700{--tw-text-opacity:1;color:rgb(55 65 81 / var(--tw-text-opacity, 1))}.text-gray-800{--tw-text-opacity:1;color:rgb(31 41 55 / var(--tw-text-opacity, 1))}.text-gray-900{--tw-text-opacity:1;color:rgb(17 24 39 / var(--tw-text-opacity, 1))}.text-green-700{--tw-text-opacity:1;color:rgb(21 128 61 / var(--tw-text-opacity, 1))}.text-purple-700{--tw-text-opacity:1;color:rgb(126 34 206 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.shadow-lg{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-sm{--tw-shadow:0 1px 2px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-xl{--tw-shadow:0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 20px 25px -5px var(--tw-shadow-color), 0 8px 10px -6px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.backdrop-blur-lg{--tw-backdrop-blur:blur(16px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition{transition-property:color, background-color, border-color, fill, stroke, opacity, box-shadow, transform, filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-transform{transition-property:transform;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.duration-300{transition-duration:300ms}.hover\:scale-105:hover{--tw-scale-x:1.05;--tw-scale-y:1.05;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.hover\:bg-blue-700:hover{--tw-bg-opacity:1;background-color:rgb(29 78 216 / var(--tw-bg-opacity, 1))}.hover\:bg-gray-300:hover{--tw-bg-opacity:1;background-color:rgb(209 213 219 / var(--tw-bg-opacity, 1))}.hover\:bg-gray-600:hover{--tw-bg-opacity:1;background-color:rgb(75 85 99 / var(--tw-bg-opacity, 1))}.hover\:bg-green-700:hover{--tw-bg-opacity:1;background-color:rgb(21 128 61 / var(--tw-bg-opacity, 1))}.hover\:bg-indigo-700:hover{--tw-bg-opacity:1;background-color:rgb(67 56 202 / var(--tw-bg-opacity, 1))}.hover\:bg-red-600:hover{--tw-bg-opacity:1;background-color:rgb(220 38 38 / var(--tw-bg-opacity, 1))}.hover\:text-blue-600:hover{--tw-text-opacity:1;color:rgb(37 99 235 / var(--tw-text-opacity, 1))}.hover\:text-white:hover{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.focus\:border-blue-500:focus{--tw-border-opacity:1;border-color:rgb(59 130 246 / var(--tw-border-opacity, 1))}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}.focus\:ring-2:focus{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000)}.focus\:ring-4:focus{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(4px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000)}.focus\:ring-blue-300:focus{--tw-ring-opacity:1;--tw-ring-color:rgb(147 197 253 / var(--tw-ring-opacity, 1))}.focus\:ring-blue-500:focus{--tw-ring-opacity:1;--tw-ring-color:rgb(59 130 246 / var(--tw-ring-opacity, 1))}.disabled\:transform-none:disabled{transform:none}.disabled\:bg-gray-400:disabled{--tw-bg-opacity:1;background-color:rgb(156 163 175 / var(--tw-bg-opacity, 1))}.group[open] .group-open\:rotate-180{--tw-rotate:180deg;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}@media (min-width: 640px){.sm\:inline-block{display:inline-block}.sm\:flex{display:flex}.sm\:p-8{padding:2rem}.sm\:px-6{padding-left:1.5rem;padding-right:1.5rem}.sm\:py-16{padding-top:4rem;padding-bottom:4rem}.sm\:text-2xl{font-size:1.5rem;line-height:2rem}.sm\:text-3xl{font-size:1.875rem;line-height:2.25rem}.sm\:text-5xl{font-size:3rem;line-height:1}.sm\:text-base{font-size:1rem;line-height:1.5rem}.sm\:text-lg{font-size:1.125rem;line-height:1.75rem}.sm\:text-xl{font-size:1.25rem;line-height:1.75rem}}@media (min-width: 768px){.md\:grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.md\:grid-cols-4{grid-template-columns:repeat(4, minmax(0, 1fr))}.md\:p-8{padding:2rem}.md\:text-3xl{font-size:1.875rem;line-height:2.25rem}}@media (min-width: 1024px){.lg\:px-8{padding-left:2rem;padding-right:2rem}.lg\:text-6xl{font-size:3.75rem;line-height:1}}</style><style type="text/css" id="mytempCss">._8mqQwQ { display: none; } ._1TWLMK.icF5zO { opacity: 0.01; }</style><link type="text/css" rel="stylesheet" charset="UTF-8" href="./Interview Buddy _ Real Interview Preparation with an AI Interviewer_files/m=el_main_css"></head>
+<body class="text-gray-800">
+
+    <!-- Header -->
+    <header class="bg-white/80 backdrop-blur-lg sticky top-0 z-40 border-b border-gray-200">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center h-16">
+            <a href="https://interviewbuddy.pages.dev/#" class="flex items-center gap-2">
+                <svg class="w-7 h-7 text-blue-600" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 18.75a6 6 0 006-6v-1.5m-6 7.5a6 6 0 01-6-6v-1.5m6 7.5v3.75m-3.75 0h7.5M12 15.75a3 3 0 01-3-3V4.5a3 3 0 116 0v8.25a3 3 0 01-3 3z"></path>
+                </svg>
+                <span class="text-xl font-bold"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">Interview Buddy</font></font></span>
+            </a>
+            <nav class="hidden sm:flex items-center gap-6 text-sm font-medium">
+                <a href="https://interviewbuddy.pages.dev/#features-section" class="text-gray-600 hover:text-blue-600 transition"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">Key Features</font></font></a>
+                <a href="https://interviewbuddy.pages.dev/#blog-section" class="text-gray-600 hover:text-blue-600 transition"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">Interview Tips</font></font></a>
+                <a href="https://interviewbuddy.pages.dev/#faq-section" class="text-gray-600 hover:text-blue-600 transition"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">Frequently Asked Questions</font></font></a>
+            </nav>
+            <a href="https://interviewbuddy.pages.dev/#app-section" class="hidden sm:inline-block bg-blue-600 text-white font-bold py-2 px-5 rounded-lg hover:bg-blue-700 transition-all duration-300"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+                Start the interview
+            </font></font></a>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-16">
+        <!-- Hero Section -->
+        <section class="text-center py-12 sm:py-16">
+            <h1 class="text-3xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-gray-900"><font dir="auto" style="vertical-align: inherit;"><span class="text-blue-600"><font dir="auto" style="vertical-align: inherit;">Get hired at your dream job</font></span><font dir="auto" style="vertical-align: inherit;"> 
+                with an AI interviewer.</font></font><br> <span class="text-blue-600"><font dir="auto" style="vertical-align: inherit;"></font></span>
+            </h1>
+            <p class="mt-6 max-w-2xl mx-auto text-base sm:text-lg text-gray-600"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+                Interview Buddy is the best interview partner that generates customized questions tailored to your job, company, and resume, and uses AI to analyze your answers in real-time to increase your chances of success.
+            </font></font></p>
+            <a href="https://interviewbuddy.pages.dev/#app-section" class="mt-8 inline-block bg-blue-600 text-white font-bold text-lg py-3 px-8 rounded-lg hover:bg-blue-700 transition-all duration-300 transform hover:scale-105"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+                Start practicing interviews for free
+            </font></font></a>
+        </section>
+
+        <!-- Features Section -->
+        <section id="features-section" class="py-12 sm:py-16">
+            <div class="text-center mb-12">
+                <h2 class="text-2xl sm:text-3xl font-bold"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">Special features unique to Interview Buddy</font></font></h2>
+                <p class="mt-4 text-gray-600"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">Discover the key features provided by AI for the best interview experience.</font></font></p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8 text-center">
+                <div class="bg-white p-6 sm:p-8 rounded-2xl shadow-lg">
+                    <h3 class="text-lg sm:text-xl font-bold mb-2"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">Customized interview questions</font></font></h3>
+                    <p class="text-gray-600 text-sm sm:text-base"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">Based on the company and job you are applying for, and your submitted resume, AI generates customized questions that are most similar to an actual interview.</font></font></p>
+                </div>
+                <div class="bg-white p-6 sm:p-8 rounded-2xl shadow-lg">
+                    <h3 class="text-lg sm:text-xl font-bold mb-2"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">Real-time AI feedback</font></font></h3>
+                    <p class="text-gray-600 text-sm sm:text-base"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">AI analyzes the appropriateness, logic, and structure of the answer in real time and provides detailed feedback along with a score.</font></font></p>
+                </div>
+                <div class="bg-white p-6 sm:p-8 rounded-2xl shadow-lg">
+                    <h3 class="text-lg sm:text-xl font-bold mb-2"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">✨ In-depth AI Coaching</font></font></h3>
+                    <p class="text-gray-600 text-sm sm:text-base"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">Going beyond simple feedback, it improves the quality of your answers by providing methods to structure them, best examples, and recommended keywords.</font></font></p>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Blog Section -->
+        <section id="blog-section" class="py-12 sm:py-16">
+            <div class="text-center mb-12">
+                <h2 class="text-2xl sm:text-3xl font-bold"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">Top Interview Tips to Guarantee Success</font></font></h2>
+                <p class="mt-4 text-gray-600"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">Prepare perfectly for your interview with the useful information provided by Interview Buddy.</font></font></p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <article class="bg-white rounded-2xl shadow-lg overflow-hidden">
+                    <div class="p-6">
+                        <h3 class="text-lg sm:text-xl font-bold mb-2"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">Mastering the STAR Method</font></font></h3>
+                        <p class="text-gray-600 text-sm sm:text-base"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">I will explain the STAR method (Situation, Task, Action, Result), the best formula for logically answering experience-based questions, in detail with examples.</font></font></p>
+                    </div>
+                </article>
+                <article class="bg-white rounded-2xl shadow-lg overflow-hidden">
+                    <div class="p-6">
+                        <h3 class="text-lg sm:text-xl font-bold mb-2"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">A 1-Minute Self-Introduction to Captivate the Interviewer</font></font></h3>
+                        <p class="text-gray-600 text-sm sm:text-base"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">How should you structure your 1-minute self-introduction, which determines your first impression? We reveal the secrets to incorporating the common characteristics of successful candidates and your own unique story.</font></font></p>
+                    </div>
+                </article>
+                <article class="bg-white rounded-2xl shadow-lg overflow-hidden">
+                    <div class="p-6">
+                        <h3 class="text-lg sm:text-xl font-bold mb-2"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">How to Turn the "Last Words" Question into an Opportunity</font></font></h3>
+                        <p class="text-gray-600 text-sm sm:text-base"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">Learn how to appeal to your passion and vision for the job without getting flustered by the final hurdle of the interview: "Do you have any last words?"</font></font></p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Ad Section -->
+        <section class="py-12 sm:py-16 flex justify-center">
+            <ins class="kakao_ad_area" style="display:none;" data-ad-unit="DAN-iQzRKtDnVIvsSNci" data-ad-width="250" data-ad-height="250" id="kakao_ad_0pdgkL"></ins>
+        </section>
+
+        <!-- App Section -->
+        <section id="app-section" class="py-12 sm:py-16">
+            <div class="w-full max-w-2xl mx-auto main-card">
+                <div class="p-6 md:p-8 border-b border-gray-200 bg-gray-50 flex justify-between items-center animate-fade-in">
+                    <div class="flex items-center gap-3">
+                        <div>
+                            <h2 class="text-xl sm:text-2xl md:text-3xl font-bold text-gray-800 text-left"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">Practical mock interview</font></font></h2>
+                            <p class="text-gray-600 text-left text-sm"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">Start the AI ​​interview right now.</font></font></p>
+                        </div>
+                    </div>
+                    <button id="help-btn" class="text-gray-400 hover:text-blue-600 transition">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-7 w-7" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M8.228 9c.549-1.165 2.03-2 3.772-2 2.21 0 4 1.343 4 3 0 1.4-1.278 2.575-3.006 2.907-.542.104-.994.54-.994 1.093m0 3h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                    </button>
+                </div>
+                <div class="p-6 md:p-8">
+                    <div id="start-screen">
+                        <div class="space-y-6">
+                            <div>
+                                <label for="job-role" class="block text-sm font-medium text-gray-700 mb-2"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">1. Job Duties (Required)</font></font></label>
+                                <input type="text" id="job-role" maxlength="50" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition" placeholder="e.g., Frontend developer, Marketer">
+                            </div>
+                            <div>
+                                <label for="company-name" class="block text-sm font-medium text-gray-700 mb-2"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">2. Company (Optional)</font></font></label>
+                                <input type="text" id="company-name" maxlength="50" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition" placeholder="Examples: Samsung Electronics, Naver">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-3"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">3. Select Interview Type</font></font></label>
+                                <div class="flex flex-wrap gap-3 justify-center">
+                                    <label class="radio-label"><input type="radio" name="interviewType" value="종합" checked=""><span><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">Comprehensive interview</font></font></span></label>
+                                    <label class="radio-label"><input type="radio" name="interviewType" value="인성"><span><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">Personality interview</font></font></span></label>
+                                    <label class="radio-label"><input type="radio" name="interviewType" value="기술"><span><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">Technical interview</font></font></span></label>
+                                </div>
+                            </div>
+                            <div class="bg-gray-50 p-4 rounded-lg border border-gray-200">
+                                <div class="flex items-center justify-between">
+                                    <label for="resume-toggle" class="text-sm font-medium text-gray-700"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">4. Resume-based interview (optional)</font></font></label>
+                                    <label class="switch"><input type="checkbox" id="resume-toggle"><span class="slider"></span></label>
+                                </div>
+                                <div id="resume-section" class="mt-4 animate-fade-in hidden">
+                                    <textarea id="resume-input" rows="6" maxlength="5000" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition" placeholder="Please paste the content here. (Max. 5,000 characters)"></textarea>
+                                </div>
+                            </div>
+                            <button id="start-btn" class="w-full bg-blue-600 text-white font-bold py-3 px-4 rounded-lg hover:bg-blue-700 transition-all duration-300 transform hover:scale-105 focus:outline-none focus:ring-4 focus:ring-blue-300 disabled:bg-gray-400 disabled:transform-none"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">Start a virtual interview</font></font></button>
+                        </div>
+                    </div>
+                    <div id="interview-screen" class="hidden">
+                        <div class="flex justify-between items-center mb-4 flex-wrap gap-2">
+                            <div class="flex items-center gap-2 flex-wrap">
+                                <span id="company-display" class="hidden text-sm font-medium text-purple-700 bg-purple-100 px-3 py-1 rounded-full"></span>
+                                <span id="job-role-display" class="text-sm font-medium text-blue-700 bg-blue-100 px-3 py-1 rounded-full"></span>
+                                <span id="interview-type-display" class="text-sm font-medium text-green-700 bg-green-100 px-3 py-1 rounded-full"></span>
+                            </div>
+                            <span id="progress-text" class="text-sm font-medium text-gray-600"></span>
+                        </div>
+                        <div id="progress-bar-container" class="w-full progress-bar-bg rounded-full h-2.5 mb-6">
+                            <div id="progress-bar" class="progress-bar bg-blue-600 h-2.5 rounded-full" style="width: 0%"></div>
+                        </div>
+                        <div id="question-container" class="mb-6 p-5 bg-gray-50 rounded-lg border border-gray-200 min-h-[120px] flex items-center justify-center">
+                            <p id="question-text" class="text-gray-800 text-lg text-center leading-relaxed"></p>
+                        </div>
+                        <div id="answer-section">
+                            <textarea id="user-answer" rows="6" maxlength="3000" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition" placeholder="Please write your answer here..."></textarea>
+                            <button id="submit-answer-btn" class="mt-4 w-full bg-green-600 text-white font-bold py-3 px-4 rounded-lg hover:bg-green-700 transition-all duration-300 transform hover:scale-105 disabled:bg-gray-400 disabled:transform-none"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">Submit your answer and receive feedback</font></font></button>
+                        </div>
+                        <div id="feedback-section" class="hidden mt-6">
+                            <h3 class="text-xl font-bold text-gray-800 mb-3 text-center"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">AI Analysis Report</font></font></h3>
+                            <div class="p-5 bg-gray-50 rounded-lg border border-gray-200 mb-4">
+                                 <h4 class="text-lg font-semibold text-gray-700 mb-4"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">Detailed score</font></font></h4>
+                                 <div id="score-display" class="space-y-4"></div>
+                            </div>
+                            <div class="p-5 bg-blue-50 rounded-lg border border-blue-200">
+                                <h4 class="text-lg font-semibold text-gray-700 mb-2"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">Detailed feedback</font></font></h4>
+                                <p id="feedback-text" class="text-gray-800 leading-relaxed whitespace-pre-wrap"></p>
+                            </div>
+                            <div id="coaching-cta-section" class="mt-4">
+                                <button id="get-coaching-btn" class="w-full bg-indigo-600 text-white font-bold py-3 px-4 rounded-lg hover:bg-indigo-700 transition-all duration-300"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">✨ Get AI Coaching (Tips for Improving Answers)</font></font></button>
+                            </div>
+                            <div id="coaching-result-section" class="hidden mt-4 p-5 bg-indigo-50 rounded-lg border border-indigo-200">
+                                <div id="coaching-loader" class="hidden flex-col items-center">
+                                    <div class="loader"></div>
+                                    <p class="mt-2 text-sm text-gray-600"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">The AI ​​coach is analyzing the answer...</font></font></p>
+                                </div>
+                                <div id="coaching-content"></div>
+                            </div>
+                            <button id="next-question-btn" class="mt-4 w-full bg-blue-600 text-white font-bold py-3 px-4 rounded-lg hover:bg-blue-700 transition-all duration-300 transform hover:scale-105"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">Get the next question</font></font></button>
+                        </div>
+                         <button id="end-interview-btn" class="mt-4 w-full bg-gray-500 text-white font-bold py-3 px-4 rounded-lg hover:bg-gray-600 transition-all duration-300"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">End interview</font></font></button>
+                    </div>
+                    <div id="loader" class="flex-col justify-center items-center py-10 min-h-[400px] hidden">
+                        <div class="loader"></div>
+                        <p id="loader-text" class="mt-4 text-gray-600"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">AI is analyzing...</font></font></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section id="faq-section" class="py-12 sm:py-16">
+            <div class="max-w-2xl mx-auto">
+                <h2 class="text-2xl sm:text-3xl font-bold text-center mb-8"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">Frequently Asked Questions (FAQ)</font></font></h2>
+                <div class="space-y-4">
+                    <details class="faq-item bg-white p-6 rounded-lg shadow-sm group">
+                        <summary class="flex justify-between items-center font-medium text-lg"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+                            Can I use Interview Buddy for free?
+                            </font></font><svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 transform transition-transform duration-300 group-open:rotate-180" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                        </summary>
+                        <p class="mt-4 text-gray-600"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">Yes, the core features of Interview Buddy are currently available for free. Anyone can hone their practical skills through AI mock interviews without any obligation.</font></font></p>
+                    </details>
+                    <details class="faq-item bg-white p-6 rounded-lg shadow-sm group">
+                        <summary class="flex justify-between items-center font-medium text-lg"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+                            Are my resume and answers stored safely?
+                            </font></font><svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 transform transition-transform duration-300 group-open:rotate-180" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                        </summary>
+                        <p class="mt-4 text-gray-600"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">Absolutely. All information you enter is not stored on the server and is used in real-time solely for generating questions and analyzing feedback. Please use it with peace of mind, as all data is lost once the interview ends or you leave the page.</font></font></p>
+                    </details>
+                    <details class="faq-item bg-white p-6 rounded-lg shadow-sm group">
+                        <summary class="flex justify-between items-center font-medium text-lg"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+                            Can I enter any job or company?
+                            </font></font><svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 transform transition-transform duration-300 group-open:rotate-180" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                        </summary>
+                        <p class="mt-4 text-gray-600"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">Yes, it is possible. AI can generate customized questions for various roles and companies based on the latest information. Feel free to input and practice regardless of the field, such as IT, marketing, finance, or public institutions.</font></font></p>
+                    </details>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 py-10">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+                <div>
+                    <h4 class="font-bold mb-2"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">Interview Buddy</font></font></h4>
+                    <p class="text-sm text-gray-400"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">Interview preparation with AI opens the path to success.</font></font></p>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-2"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">Shortcut</font></font></h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="https://interviewbuddy.pages.dev/#features-section" class="text-gray-400 hover:text-white"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">Key Features</font></font></a></li>
+                        <li><a href="https://interviewbuddy.pages.dev/#app-section" class="text-gray-400 hover:text-white"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">Start of interview</font></font></a></li>
+                        <li><a href="https://interviewbuddy.pages.dev/#blog-section" class="text-gray-400 hover:text-white"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">Interview Tips</font></font></a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-2"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">backup</font></font></h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="https://interviewbuddy.pages.dev/#faq-section" class="text-gray-400 hover:text-white"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">Frequently Asked Questions</font></font></a></li>
+                        <li><a href="mailto:contact@interviewbuddy.com" class="text-gray-400 hover:text-white"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">Contact Us</font></font></a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-2"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">Terms and conditions</font></font></h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="https://interviewbuddy.pages.dev/privacy.html" target="_blank" class="text-gray-400 hover:text-white"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">privacy policy</font></font></a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="mt-8 pt-6 border-t border-gray-700 text-center text-gray-500 text-sm">
+                <p><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">© 2024 Interview Buddy. All Rights Reserved.</font></font></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modals -->
+    <div id="confirm-modal" class="modal-overlay hidden fixed inset-0 bg-black bg-opacity-50 z-50 items-center justify-center">
+        <div class="modal-content animate-fade-in bg-white p-8 rounded-2xl shadow-xl w-full max-w-sm">
+            <p id="modal-text" class="text-lg text-gray-800 mb-6"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">Are you sure you want to end the interview?</font></font></p>
+            <div class="flex justify-center gap-4">
+                <button id="modal-cancel-btn" class="px-6 py-2 bg-gray-200 text-gray-800 rounded-lg hover:bg-gray-300 transition"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">cancellation</font></font></button>
+                <button id="modal-confirm-btn" class="px-6 py-2 bg-red-500 text-white rounded-lg hover:bg-red-600 transition"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">end</font></font></button>
+            </div>
+        </div>
+    </div>
+    <div id="help-modal" class="modal-overlay hidden fixed inset-0 bg-black bg-opacity-50 z-50 items-center justify-center">
+        <div class="modal-content animate-fade-in bg-white p-8 rounded-2xl shadow-xl w-full max-w-md">
+            <h3><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">How to use Interview Buddy</font></font></h3>
+            <ul>
+                <li><span class="icon"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M16.862 4.487l1.687-1.688a1.875 1.875 0 112.652 2.652L10.582 16.07a4.5 4.5 0 01-1.897 1.13L6 18l.8-2.685a4.5 4.5 0 011.13-1.897l8.932-8.931zm0 0L19.5 7.125M18 14v4.75A2.25 2.25 0 0115.75 21H5.25A2.25 2.25 0 013 18.75V8.25A2.25 2.25 0 015.25 6H10"></path></svg></span><div><strong><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">Step 1: Enter Information.</font></font></strong><br><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;"> Select the position and company you wish to apply for (optional), and the interview type. If you want resume-based questions, paste your content.</font></font></div></li>
+                <li><span class="icon"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M9.879 7.519c1.171-1.025 3.071-1.025 4.242 0 1.172 1.025 1.172 2.687 0 3.712-.203.179-.43.326-.67.442-.745.361-1.45.999-1.45 1.827v.75M21 12a9 9 0 11-18 0 9 9 0 0118 0zm-9 5.25h.008v.008H12v-.008z"></path></svg></span><div><strong><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">Step 2: Conduct the Interview.</font></font></strong><br><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;"> Answer the questions generated by the AI ​​and press 'Submit Answer'. The AI ​​analyzes your answers and provides a score and feedback.</font></font></div></li>
+                <li><span class="icon"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M16.023 9.348h4.992v-.001M2.985 19.644v-4.992m0 0h4.992m-4.993 0l3.181 3.183a8.25 8.25 0 0011.667 0l3.181-3.183m-4.991 0l-3.182-3.182a8.25 8.25 0 00-11.667 0l3.182 3.182z"></path></svg></span><div><strong><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">Step 3: Get AI Coaching.</font></font></strong><br><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;"> After receiving feedback, click 'Get AI Coaching' to improve your skills by checking specific tips and best examples to enhance your answers.</font></font></div></li>
+            </ul>
+            <button id="help-modal-close-btn" class="mt-6 w-full bg-blue-600 text-white font-bold py-2 px-4 rounded-lg hover:bg-blue-700 transition"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">close</font></font></button>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const dom = {
+                startScreen: document.getElementById('start-screen'),
+                interviewScreen: document.getElementById('interview-screen'),
+                jobRoleInput: document.getElementById('job-role'),
+                companyNameInput: document.getElementById('company-name'),
+                resumeToggle: document.getElementById('resume-toggle'),
+                resumeSection: document.getElementById('resume-section'),
+                resumeInput: document.getElementById('resume-input'),
+                startBtn: document.getElementById('start-btn'),
+                jobRoleDisplay: document.getElementById('job-role-display'),
+                companyDisplay: document.getElementById('company-display'),
+                interviewTypeDisplay: document.getElementById('interview-type-display'),
+                questionContainer: document.getElementById('question-container'),
+                questionText: document.getElementById('question-text'),
+                answerSection: document.getElementById('answer-section'),
+                userAnswer: document.getElementById('user-answer'),
+                submitAnswerBtn: document.getElementById('submit-answer-btn'),
+                feedbackSection: document.getElementById('feedback-section'),
+                scoreDisplay: document.getElementById('score-display'),
+                feedbackText: document.getElementById('feedback-text'),
+                nextQuestionBtn: document.getElementById('next-question-btn'),
+                endInterviewBtn: document.getElementById('end-interview-btn'),
+                loader: document.getElementById('loader'),
+                loaderText: document.getElementById('loader-text'),
+                confirmModal: document.getElementById('confirm-modal'),
+                modalConfirmBtn: document.getElementById('modal-confirm-btn'),
+                modalCancelBtn: document.getElementById('modal-cancel-btn'),
+                helpBtn: document.getElementById('help-btn'),
+                helpModal: document.getElementById('help-modal'),
+                helpModalCloseBtn: document.getElementById('help-modal-close-btn'),
+                progressBar: document.getElementById('progress-bar'),
+                progressText: document.getElementById('progress-text'),
+                getCoachingBtn: document.getElementById('get-coaching-btn'),
+                coachingCtaSection: document.getElementById('coaching-cta-section'),
+                coachingResultSection: document.getElementById('coaching-result-section'),
+                coachingLoader: document.getElementById('coaching-loader'),
+                coachingContent: document.getElementById('coaching-content'),
+            };
+
+            let state = {
+                jobRole: '',
+                company: '',
+                resume: '',
+                interviewType: '종합',
+                questions: [],
+                currentQuestionIndex: 0,
+                lastAnswer: '',
+                lastFeedback: '',
+            };
+
+            async function callApi(prompt, useJson = false) {
+                try {
+                    const response = await fetch('/api', {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify({ prompt, useJson })
+                    });
+                    if (!response.ok) {
+                        const errorData = await response.json();
+                        showNotification(`오류: ${errorData.error || '서버 응답 오류'}`, 'error');
+                        return null;
+                    }
+                    const responseText = await response.text();
+                    try {
+                        const parsed = JSON.parse(responseText);
+                        if (parsed.error) {
+                            showNotification(`오류: ${parsed.error}`, 'error');
+                            return null;
+                        }
+                        return parsed;
+                    } catch (e) { return responseText; }
+                } catch (error) {
+                    console.error("Error calling server API:", error);
+                    showNotification("네트워크 오류가 발생했습니다.", 'error');
+                    return null;
+                }
+            }
+
+            function showLoader(show, text = "AI가 분석 중입니다...") {
+                dom.loaderText.textContent = text;
+                const appContainer = document.querySelector('#app-section .p-6, #app-section .p-8');
+                if (show) {
+                    appContainer.classList.add('hidden');
+                    dom.loader.classList.remove('hidden');
+                    dom.loader.classList.add('flex');
+                } else {
+                    dom.loader.classList.add('hidden');
+                    dom.loader.classList.remove('flex');
+                    appContainer.classList.remove('hidden');
+                    appContainer.classList.add('animate-fade-in');
+                }
+            }
+
+            function showNotification(message, type = 'info') {
+                const notification = document.createElement('div');
+                notification.textContent = message;
+                notification.className = 'notification fixed top-5 left-1/2 -translate-x-1/2 z-50 p-3 rounded-lg shadow-lg text-white animate-fade-in';
+                notification.style.backgroundColor = type === 'error' ? '#ef4444' : '#22c55e';
+                document.body.appendChild(notification);
+                setTimeout(() => {
+                    notification.style.opacity = '0';
+                    notification.style.transform = 'translate(-50%, -20px)';
+                    setTimeout(() => notification.remove(), 300);
+                }, 3000);
+            }
+            
+            function showModal(modal) { modal.classList.remove('hidden'); modal.classList.add('flex'); }
+            function hideModal(modal) { modal.classList.add('hidden'); modal.classList.remove('flex'); }
+
+            function resetUI() {
+                dom.startScreen.classList.remove('hidden');
+                dom.interviewScreen.classList.add('hidden');
+                dom.jobRoleInput.value = '';
+                dom.companyNameInput.value = '';
+                dom.resumeInput.value = '';
+                dom.resumeToggle.checked = false;
+                dom.resumeSection.classList.add('hidden');
+                dom.userAnswer.value = '';
+                state = { ...state, jobRole: '', company: '', resume: '', interviewType: '종합', questions: [], currentQuestionIndex: 0 };
+                document.querySelector('input[name="interviewType"][value="종합"]').checked = true;
+                hideModal(dom.confirmModal);
+            }
+
+            function updateProgress() {
+                const progress = ((state.currentQuestionIndex + 1) / state.questions.length) * 100;
+                dom.progressBar.style.width = `${progress}%`;
+                dom.progressText.textContent = `질문 ${state.currentQuestionIndex + 1} / ${state.questions.length}`;
+            }
+
+            function displayCurrentQuestion() {
+                if (state.currentQuestionIndex < state.questions.length) {
+                    dom.questionText.textContent = state.questions[state.currentQuestionIndex];
+                    dom.questionContainer.classList.remove('animate-fade-in');
+                    void dom.questionContainer.offsetWidth;
+                    dom.questionContainer.classList.add('animate-fade-in');
+                    dom.answerSection.classList.remove('hidden');
+                    dom.feedbackSection.classList.add('hidden');
+                    dom.coachingCtaSection.classList.add('hidden');
+                    dom.coachingResultSection.classList.add('hidden');
+                    dom.coachingContent.innerHTML = '';
+                    dom.userAnswer.value = '';
+                    dom.userAnswer.focus();
+                    updateProgress();
+                    dom.nextQuestionBtn.textContent = state.currentQuestionIndex === state.questions.length - 1 ? '최종 결과 보기' : '다음 질문 받기';
+                    dom.nextQuestionBtn.disabled = false;
+                } else {
+                    dom.questionText.textContent = '모든 면접 질문이 완료되었습니다. 수고하셨습니다!';
+                    dom.answerSection.classList.add('hidden');
+                    dom.feedbackSection.classList.add('hidden');
+                    dom.nextQuestionBtn.classList.add('hidden');
+                    dom.progressText.textContent = `면접 완료!`;
+                }
+            }
+            
+            async function startInterview() {
+                showLoader(true, "AI가 맞춤형 면접 질문을 생성 중입니다...");
+                const companyCtx = state.company ? `The candidate is applying to '${state.company}'. Tailor the questions to this specific company, considering its culture, products, and recent news.` : '';
+                const resumeCtx = state.resume ? `Please also tailor the questions based on the following resume: "${state.resume}".` : '';
+                const prompt = `You are a professional hiring manager. For a '${state.jobRole}' position, generate a list of 7 insightful interview questions for a '${state.interviewType}' style interview. ${companyCtx} ${resumeCtx} Your response MUST be a JSON object with a single key "questions" which is an array of strings. Do not include any other text or formatting.`;
+                const result = await callApi(prompt, true);
+                if (result && result.questions && result.questions.length > 0) {
+                    state.questions = result.questions;
+                    state.currentQuestionIndex = 0;
+                    dom.startScreen.classList.add('hidden');
+                    dom.interviewScreen.classList.remove('hidden');
+                    dom.interviewScreen.classList.add('animate-fade-in');
+                    dom.jobRoleDisplay.textContent = state.jobRole;
+                    if (state.company) {
+                        dom.companyDisplay.textContent = state.company;
+                        dom.companyDisplay.classList.remove('hidden');
+                    } else {
+                        dom.companyDisplay.classList.add('hidden');
+                    }
+                    dom.interviewTypeDisplay.textContent = `${state.interviewType} 면접`;
+                    displayCurrentQuestion();
+                } else {
+                    showNotification("질문을 생성하는 데 실패했습니다. 다시 시도해주세요.", "error");
+                }
+                showLoader(false);
+                dom.startBtn.disabled = false;
+                dom.startBtn.textContent = '가상 면접 시작하기';
+            }
+            
+            function parseAndDisplayAnalysis(analysisText) {
+                state.lastFeedback = analysisText;
+                if (typeof analysisText !== 'string') {
+                    dom.feedbackText.textContent = "피드백을 분석하는 데 실패했습니다.";
+                    dom.scoreDisplay.innerHTML = `<p class="text-sm text-gray-500">점수를 불러올 수 없습니다.</p>`;
+                    return;
+                }
+                const scoreRegex = /^\s*([가-힣\s]+):\s*(\d+)\/10/gm;
+                const feedbackRegex = /FEEDBACK_SECTION\s*([\s\S]*)/;
+                let scores = [];
+                let match;
+                while ((match = scoreRegex.exec(analysisText)) !== null) {
+                    scores.push({ category: match[1].trim(), score: parseInt(match[2]) });
+                }
+                const feedbackMatch = analysisText.match(feedbackRegex);
+                const feedback = feedbackMatch ? feedbackMatch[1].trim() : "피드백을 가져오는 데 실패했습니다.";
+                dom.scoreDisplay.innerHTML = '';
+                if (scores.length > 0) {
+                    scores.forEach(({ category, score }) => {
+                        const scoreValue = score * 10;
+                        const barColor = scoreValue >= 80 ? 'bg-green-500' : scoreValue >= 50 ? 'bg-yellow-500' : 'bg-red-500';
+                        dom.scoreDisplay.innerHTML += `<div class="score-item"><div class="flex justify-between items-center mb-1"><span class="text-sm font-medium text-gray-600">${category}</span><span class="text-sm font-bold text-gray-800">${score}/10</span></div><div class="w-full progress-bar-bg rounded-full h-2"><div class="progress-bar ${barColor} h-2 rounded-full" style="width: ${scoreValue}%"></div></div></div>`;
+                    });
+                } else {
+                    dom.scoreDisplay.innerHTML = `<p class="text-sm text-gray-500">점수를 불러올 수 없습니다.</p>`;
+                }
+                dom.feedbackText.textContent = feedback;
+            }
+
+            async function getFeedback() {
+                const answer = dom.userAnswer.value.trim();
+                if (!answer) {
+                    showNotification('답변을 입력해주세요.', 'error');
+                    return;
+                }
+                state.lastAnswer = answer;
+                dom.submitAnswerBtn.disabled = true;
+                dom.submitAnswerBtn.textContent = 'AI 분석 중...';
+                const companyCtx = state.company ? `The candidate is applying to '${state.company}'.` : '';
+                const resumeCtx = state.resume ? `The candidate's resume is: "${state.resume}".` : '';
+                const prompt = `As an expert interview coach, analyze the following answer for a '${state.interviewType}' interview question.
+                - Role: '${state.jobRole}'
+                - ${companyCtx}
+                - Question: "${state.questions[state.currentQuestionIndex]}"
+                - Answer: "${answer}"
+                - ${resumeCtx}
+                Your response must be in Korean and follow this exact format:
+                SCORE_SECTION
+                답변 적절성: [score]/10
+                논리성: [score]/10
+                구조: [score]/10
+                종합 점수: [score]/10
+                FEEDBACK_SECTION
+                [잘한 점 (Strengths)]
+                - [Detailed good point 1]
+                [부족한 점 (Weaknesses)]
+                - [Detailed weakness 1]
+                [수정 제안 (Suggestions for Revision)]
+                - [Provide a concrete example of how to rephrase or improve the answer]`;
+                showLoader(true);
+                const analysis = await callApi(prompt, false);
+                showLoader(false);
+                if(analysis) {
+                    dom.answerSection.classList.add('hidden');
+                    dom.feedbackSection.classList.remove('hidden');
+                    dom.feedbackSection.classList.add('animate-fade-in');
+                    dom.coachingCtaSection.classList.remove('hidden');
+                    parseAndDisplayAnalysis(analysis);
+                }
+                dom.submitAnswerBtn.disabled = false;
+                dom.submitAnswerBtn.textContent = '답변 제출 및 피드백 받기';
+            }
+
+            async function getCoachingTips() {
+                dom.coachingCtaSection.classList.add('hidden');
+                dom.coachingResultSection.classList.remove('hidden');
+                dom.coachingLoader.classList.remove('hidden');
+                dom.coachingLoader.classList.add('flex');
+                dom.coachingContent.innerHTML = '';
+                const prompt = `You are an expert interview coach. Based on the user's answer and the initial feedback, provide advanced coaching to help them improve.
+                - Question: "${state.questions[state.currentQuestionIndex]}"
+                - User's Answer: "${state.lastAnswer}"
+                - Initial AI Feedback: "${state.lastFeedback}"
+                Provide your coaching in Korean, following this exact structure with Markdown-style headers:
+                ### 답변 구조 개선하기
+                Provide a step-by-step guide on how to better structure the answer. For example, using the STAR method.
+                ### 모범 답변 예시
+                **1. 간결한 버전:**
+                [Provide a concise, strong example answer.]
+                **2. 상세한 버전:**
+                [Provide a more detailed example answer that elaborates on key points.]
+                ### 추천 키워드 및 문구
+                - **키워드 1:** [설명]
+                - **키워드 2:** [설명]
+                - **키워드 3:** [설명]`;
+                const coachingText = await callApi(prompt, false);
+                dom.coachingLoader.classList.add('hidden');
+                dom.coachingLoader.classList.remove('flex');
+                if (coachingText) {
+                    let html = coachingText
+                        .replace(/### (.*)/g, '<h4 class="text-lg font-bold text-indigo-800 mb-2 mt-4">$1</h4>')
+                        .replace(/\*\*([^*]+)\*\*/g, '<strong class="font-semibold text-indigo-900">$1</strong>')
+                        .replace(/\n- (.*)/g, '<li class="ml-4 list-disc">$1</li>')
+                        .replace(/\n/g, '<br>');
+                    dom.coachingContent.innerHTML = html;
+                    dom.coachingContent.classList.add('animate-fade-in');
+                } else {
+                    dom.coachingContent.innerHTML = '<p class="text-red-500">코칭 팁을 생성하는 데 실패했습니다. 잠시 후 다시 시도해주세요.</p>';
+                }
+            }
+
+            // --- Event Listeners ---
+            dom.helpBtn.addEventListener('click', () => showModal(dom.helpModal));
+            dom.helpModalCloseBtn.addEventListener('click', () => hideModal(dom.helpModal));
+            dom.resumeToggle.addEventListener('change', () => {
+                dom.resumeSection.classList.toggle('hidden');
+                if (!dom.resumeSection.classList.contains('hidden')) {
+                    dom.resumeSection.classList.add('animate-fade-in');
+                }
+            });
+            dom.startBtn.addEventListener('click', () => {
+                state.jobRole = dom.jobRoleInput.value.trim();
+                if (!state.jobRole) {
+                    showNotification('직무를 입력해주세요.', 'error');
+                    return;
+                }
+                state.company = dom.companyNameInput.value.trim();
+                state.interviewType = document.querySelector('input[name="interviewType"]:checked').value;
+                if (dom.resumeToggle.checked) {
+                    state.resume = dom.resumeInput.value.trim();
+                    if (!state.resume) {
+                        showNotification('이력서 내용을 입력해주세요.', 'error');
+                        return;
+                    }
+                } else { state.resume = ''; }
+                dom.startBtn.disabled = true;
+                dom.startBtn.textContent = '질문 생성 중...';
+                startInterview();
+            });
+            dom.submitAnswerBtn.addEventListener('click', getFeedback);
+            dom.getCoachingBtn.addEventListener('click', getCoachingTips);
+            dom.nextQuestionBtn.addEventListener('click', () => {
+                if (state.currentQuestionIndex === state.questions.length - 1) {
+                    dom.questionText.textContent = '모든 면접 질문이 완료되었습니다. 수고하셨습니다!';
+                    dom.answerSection.classList.add('hidden');
+                    dom.feedbackSection.classList.add('hidden');
+                    dom.nextQuestionBtn.classList.add('hidden');
+                    dom.progressText.textContent = `면접 완료!`;
+                } else {
+                    state.currentQuestionIndex++;
+                    displayCurrentQuestion();
+                }
+            });
+            dom.endInterviewBtn.addEventListener('click', () => showModal(dom.confirmModal));
+            dom.modalCancelBtn.addEventListener('click', () => hideModal(dom.confirmModal));
+            dom.modalConfirmBtn.addEventListener('click', resetUI);
+            dom.jobRoleInput.addEventListener('keyup', (event) => {
+                if (event.key === 'Enter') dom.startBtn.click();
+            });
+        });
+    </script>
+<!-- Cloudflare Pages Analytics --><script defer="" src="./Interview Buddy _ Real Interview Preparation with an AI Interviewer_files/beacon.min.js" data-cf-beacon="{&quot;token&quot;: &quot;76d4a84a9f654c7eab5e61647a207ce9&quot;}"></script><!-- Cloudflare Pages Analytics --><div id="goog-gt-tt" class="VIpgJd-yAWNEb-L7lbkb skiptranslate" style="display: none; border-radius: 12px; margin: 0 0 0 -23px; padding: 0; font-family: 'Google Sans', Arial, sans-serif;" data-id=""><div id="goog-gt-vt" class="VIpgJd-yAWNEb-hvhgNd"><div class="VIpgJd-yAWNEb-hvhgNd-Ud7fr"><img src="./Interview Buddy _ Real Interview Preparation with an AI Interviewer_files/logo_translate_2026_color_1x_web_24dp.png" srcset="https://www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_2x_web_24dp.png 2x" width="24" height="24" alt=""><div class=" VIpgJd-yAWNEb-hvhgNd-IuizWc-i3jM8c " dir="ltr">Original text</div></div><div class="VIpgJd-yAWNEb-hvhgNd-k77Iif"><div id="goog-gt-original-text" class="VIpgJd-yAWNEb-nVMfcd-fmcmS VIpgJd-yAWNEb-hvhgNd-axAV1"></div></div><div class="VIpgJd-yAWNEb-hvhgNd-N7Eqid ltr"><div class="VIpgJd-yAWNEb-hvhgNd-N7Eqid-B7I4Od ltr" dir="ltr"><div class="VIpgJd-yAWNEb-hvhgNd-UTujCb">Rate this translation</div><div class="VIpgJd-yAWNEb-hvhgNd-eO9mKe">Your feedback will be used to help improve Google Translate</div></div><div class="VIpgJd-yAWNEb-hvhgNd-xgov5 ltr"><button id="goog-gt-thumbUpButton" type="button" class="VIpgJd-yAWNEb-hvhgNd-bgm6sf" title="Good translation" aria-label="Good translation" aria-pressed="false"><span id="goog-gt-thumbUpIcon"><svg width="24" height="24" viewBox="0 0 24 24" focusable="false" class="VIpgJd-yAWNEb-hvhgNd-THI6Vb NMm5M"><path d="M21 7h-6.31l.95-4.57.03-.32c0-.41-.17-.79-.44-1.06L14.17 0S7.08 6.85 7 7H2v13h16c.83 0 1.54-.5 1.84-1.22l3.02-7.05c.09-.23.14-.47.14-.73V9c0-1.1-.9-2-2-2zM7 18H4V9h3v9zm14-7l-3 7H9V8l4.34-4.34L12 9h9v2z"></path></svg></span><span id="goog-gt-thumbUpIconFilled"><svg width="24" height="24" viewBox="0 0 24 24" focusable="false" class="VIpgJd-yAWNEb-hvhgNd-THI6Vb NMm5M"><path d="M21 7h-6.31l.95-4.57.03-.32c0-.41-.17-.79-.44-1.06L14.17 0S7.08 6.85 7 7v13h11c.83 0 1.54-.5 1.84-1.22l3.02-7.05c.09-.23.14-.47.14-.73V9c0-1.1-.9-2-2-2zM5 7H1v13h4V7z"></path></svg></span></button><button id="goog-gt-thumbDownButton" type="button" class="VIpgJd-yAWNEb-hvhgNd-bgm6sf" title="Poor translation" aria-label="Poor translation" aria-pressed="false"><span id="goog-gt-thumbDownIcon"><svg width="24" height="24" viewBox="0 0 24 24" focusable="false" class="VIpgJd-yAWNEb-hvhgNd-THI6Vb NMm5M"><path d="M3 17h6.31l-.95 4.57-.03.32c0 .41.17.79.44 1.06L9.83 24s7.09-6.85 7.17-7h5V4H6c-.83 0-1.54.5-1.84 1.22l-3.02 7.05c-.09.23-.14.47-.14.73v2c0 1.1.9 2 2 2zM17 6h3v9h-3V6zM3 13l3-7h9v10l-4.34 4.34L12 15H3v-2z"></path></svg></span><span id="goog-gt-thumbDownIconFilled"><svg width="24" height="24" viewBox="0 0 24 24" focusable="false" class="VIpgJd-yAWNEb-hvhgNd-THI6Vb NMm5M"><path d="M3 17h6.31l-.95 4.57-.03.32c0 .41.17.79.44 1.06L9.83 24s7.09-6.85 7.17-7V4H6c-.83 0-1.54.5-1.84 1.22l-3.02 7.05c-.09.23-.14.47-.14.73v2c0 1.1.9 2 2 2zm16 0h4V4h-4v13z"></path></svg></span></button></div></div><div id="goog-gt-votingHiddenPane" class="VIpgJd-yAWNEb-hvhgNd-aXYTce"><form id="goog-gt-votingForm" action="https://translate.googleapis.com/translate_voting?client=te_lib" method="post" target="votingFrame" class="VIpgJd-yAWNEb-hvhgNd-aXYTce"><input type="text" name="sl" id="goog-gt-votingInputSrcLang"><input type="text" name="tl" id="goog-gt-votingInputTrgLang"><input type="text" name="query" id="goog-gt-votingInputSrcText"><input type="text" name="gtrans" id="goog-gt-votingInputTrgText"><input type="text" name="vote" id="goog-gt-votingInputVote"></form><iframe name="votingFrame" frameborder="0" src="./Interview Buddy _ Real Interview Preparation with an AI Interviewer_files/saved_resource.html"></iframe></div></div></div>
+</body></html>
